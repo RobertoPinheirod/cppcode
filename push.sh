@@ -14,4 +14,4 @@ git commit -m "$mensagem"
 # 4. Envia para o GitHub
 git push
 
-echo "Feito! Seu progresso em Rust está salvo no GitHub."
+echo "Feito! Seu progresso em C++ está salvo no GitHub."
